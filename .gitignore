@@ -1,4 +1,4 @@
-./obj
-./idea
-./bin
-./vscode
+.vscode/
+bin/
+obj/
+.idea/
